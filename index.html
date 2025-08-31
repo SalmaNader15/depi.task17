@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- الطريقه الاولي  -->
+
+    <!-- <label for="text" style="display: block;">First Name</label>
+    <input type="text" placeholder="Enter your first name" id="text">
+    <label for="name" style="display: block;">Last Name</label>
+    <input type="text" placeholder="Enter your last name" id="name">
+    <button onclick="add();" style="display: block;">add</button>
+    <ul></ul> -->
+
+    <!-- الطريقه التانيه  -->
+
+    <!-- <label for="text" style="display: block;">First Name</label>
+    <input type="text" placeholder="Enter your first name" id="text">
+    <label for="name" style="display: block;">Last Name</label>
+    <input type="text" placeholder="Enter your last name" id="name">
+    <button style="display: block;">add</button>
+    <ul></ul> -->
+    
+    <!-- الطريقه التالته -->
+    <label for="text" style="display: block;">First Name</label>
+    <input type="text" placeholder="Enter your first name" id="text">
+    <label for="name" style="display: block;">Last Name</label>
+    <input type="text" placeholder="Enter your last name" id="name">
+    <button style="display: block;">add</button>
+    <ul></ul>
+
+    <div style="width: 200px; height: 200px; background-color: blueviolet;"></div>
+
+    <div style="width: 300px; height: 300px; border: 1px solid blue; display: flex ; justify-content: center; align-items: center; margin: 20px; background-size: contain; background-repeat: no-repeat ; background-position: center center;" class="view"></div>
+    <div style="display: flex;">
+        <img src="Orange7.png" alt="" style="width: 200px; height: 200px;">
+        <img src="Pinaple7.png" alt="" style="width: 200px; height: 200px;">
+        <img src="pngwing 1.png" alt="" style="width: 200px; height: 200px;">
+    </div>
+    
+
+</body>
+<script>
+    // الطريفه الاولي
+
+    // var inputfirst=document.querySelector("#text");
+    // var inputlast=document.querySelector("#name");
+    // var div=document.querySelector("ul");
+    // function add() {
+    //     if (inputfirst.value.trim() && inputlast.value.trim()) {
+    //         div.innerHTML+=`<li>Welcome : ${inputfirst.value} ${inputlast.value}</li>`;
+    //     }
+    //     inputfirst.value="";
+    //     inputlast.value="";
+    // }
+
+    // الطريقه التانيه
+
+    // var inputfirst=document.querySelector("#text");
+    // var inputlast=document.querySelector("#name");
+    // var div=document.querySelector("ul");
+    // var button=document.querySelector("button");
+    // button.onclick=add;
+    // function add() {
+    //     if (inputfirst.value.trim() && inputlast.value.trim()) {
+    //         div.innerHTML+=`<li>Welcome : ${inputfirst.value} ${inputlast.value}</li>`;
+    //     }
+    //     inputfirst.value="";
+    //     inputlast.value="";
+    // }
+
+    // الطريقه التالته
+    var inputfirst=document.querySelector("#text");
+    var inputlast=document.querySelector("#name");
+    var div=document.querySelector("ul");
+    var button=document.querySelector("button");
+    function add() {
+        if (inputfirst.value.trim() && inputlast.value.trim()) {
+            div.innerHTML+=`<li>Welcome : ${inputfirst.value} ${inputlast.value}</li>`;
+        }
+        inputfirst.value="";
+        inputlast.value="";
+    }
+    button.addEventListener("click",add);
+
+    let a=document.querySelector("div");
+    a.addEventListener("mousemove",(e)=>{a.innerHTML=`${e.screenX} , ${e.screenY}`});
+    a.addEventListener("mouseleave",(e)=>{a.innerHTML=` `});
+    
+    let view=document.querySelector(".view")
+    let photo=document.querySelectorAll("img")
+    for (let index = 0; index < 3; index++) {
+        photo[index].addEventListener("mouseenter",(e)=>{
+        view.style.backgroundImage=`url(${e.target.src})`
+    })}
+    for (let index = 0; index < 3; index++) {
+        photo[index].addEventListener("mouseleave",(e)=>{view.style.backgroundImage=``})
+        
+    }
+    console.log("20"+2);
+    
+    
+    
+</script>
+</html>
